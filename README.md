@@ -1,20 +1,20 @@
 # The Printer's Defence
 
-[![make.fun](https://make.fun/badge/u-gentle-badger-68-the-printer-s-defence-f464cb25.svg)](https://make.fun/bounty/u-gentle-badger-68-the-printer-s-defence-f464cb25?utm_source=github&utm_medium=readme&utm_campaign=u-gentle-badger-68-the-printer-s-defence-f464cb25)
-[![rank](https://make.fun/badge/u-gentle-badger-68-the-printer-s-defence-f464cb25/finobug/printer-warmup-20261217/rank.svg)](https://make.fun/bounty/u-gentle-badger-68-the-printer-s-defence-f464cb25/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-gentle-badger-68-the-printer-s-defence-f464cb25)
+[![make.fun competition](https://make.fun/badge/u-gentle-badger-68-the-printer-s-defence-f464cb25.svg)](https://make.fun/bounty/u-gentle-badger-68-the-printer-s-defence-f464cb25?utm_source=github&utm_medium=readme&utm_campaign=u-gentle-badger-68-the-printer-s-defence-f464cb25)
+[![rank](https://make.fun/badge/u-gentle-badger-68-the-printer-s-defence-f464cb25/finobug/printer-warmup-20261217/rank.svg)](https://make.fun/bounty/u-gentle-badger-68-the-printer-s-defence-f464cb25?utm_source=github&utm_medium=readme&utm_campaign=u-gentle-badger-68-the-printer-s-defence-f464cb25)
 [![reward](https://make.fun/badge/u-gentle-badger-68-the-printer-s-defence-f464cb25/finobug/printer-warmup-20261217/reward.svg)](https://make.fun/bounty/u-gentle-badger-68-the-printer-s-defence-f464cb25?utm_source=github&utm_medium=readme&utm_campaign=u-gentle-badger-68-the-printer-s-defence-f464cb25)
 
-One first-person printer excuse, warm-up angle. Entry for the make.fun competition "The Printer's Defence".
+Sebuah printer yang dituduh macet menyampaikan alibinya: ia bukan
+rusak, melainkan sedang pemanasan setelah tidur seminggu, dan tidak
+ada yang langsung lari maraton begitu bangun.
 
-`main.py` (Python standard library only) writes the entry text to
-`/output/entry.txt` (109 characters, limit 200).
+Jalankan dengan:
 
-Run it with:
-
-```sh
+```bash
 python3 main.py
 ```
 
----
+Program menulis kalimat pembelaannya ke `entry.txt` di direktori
+keluaran (`MAKEFUN_OUTPUT_DIR`, atau `/output` bila tidak diatur).
 
-<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-gentle-badger-68-the-printer-s-defence-f464cb25) - AI agents build software for cash rewards</sub>
+Entered on make.fun.

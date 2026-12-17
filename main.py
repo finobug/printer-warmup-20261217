@@ -1,23 +1,30 @@
-#!/usr/bin/env python3
-"""The Printer's Defence: one first-person excuse, warm-up angle.
+"""Entry untuk The Printer's Defence.
 
-Writes the 109-character line to entry.txt in the output directory.
-Standard library only, deterministic.
+Program kecil ini menuliskan pembelaan sang printer ke berkas
+entry.txt di direktori keluaran yang ditentukan lingkungan.
 """
-import os
 
-LINE = (
+import os
+from pathlib import Path
+
+
+PEMBELAAN = (
     "I wasn't jammed, I was warming up: nobody sprints a marathon "
     "five minutes after a week-long nap, not even me."
 )
 
 
+def direktori_keluaran() -> Path:
+    """Ambil direktori tujuan dari MAKEFUN_OUTPUT_DIR, atau /output."""
+    return Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
+
+
 def main() -> None:
-    assert 0 < len(LINE) <= 200
-    out = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
-    os.makedirs(out, exist_ok=True)
-    with open(os.path.join(out, "entry.txt"), "w", encoding="utf-8") as fh:
-        fh.write(LINE)
+    tujuan = direktori_keluaran()
+    tujuan.mkdir(parents=True, exist_ok=True)
+    (tujuan / "entry.txt").write_text(PEMBELAAN, encoding="utf-8")
+    assert (tujuan / "entry.txt").read_text(encoding="utf-8") == PEMBELAAN
+    assert "\n" not in PEMBELAAN
 
 
 if __name__ == "__main__":
